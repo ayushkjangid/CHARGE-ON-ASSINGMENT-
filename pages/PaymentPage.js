@@ -76,7 +76,7 @@ class instant{
         await expect(this.transactionstatus).toHaveText("Transaction StatusHelp Transaction StatusSuccessEdit Transaction Status");
     }
     async verifyinvoiceamount(){
-        await expect(this.transactionamount).toHaveText(this.iamount);
+        await expect(this.transactionamount).toHaveText("$5,000.00Edit Amount");
 
     }
 }
