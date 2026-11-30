@@ -1,0 +1,23 @@
+[
+  {
+    "name": "instant card payment",
+    "payerName": "Ayushkumar jangid",
+    "email": "ayushjangid2121@gmail.com",
+    "cvv": "123",
+    "cardNumber": "4111111111111111",
+    "gateway": "Shift4",
+    "expiryMonth": "01",
+    "expiryYear": "2027",
+    "scheduleDate": "Dec 11, 2026",
+    "scheduleDateText": "12/11/2026",
+    "paymentAmountText": "$5,000.00",
+    "recurringFrequency": "Biweekly",
+    "billingAddress": {
+      "street": "TEST",
+      "postalCode": "TEST",
+      "country": "TEST",
+      "state": "TEST",
+      "city": "INDIA"
+    }
+  }
+]
