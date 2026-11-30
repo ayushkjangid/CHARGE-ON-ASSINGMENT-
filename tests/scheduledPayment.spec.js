@@ -4,7 +4,7 @@ import Schedule from '../pages/ScheduledPaymentPage';
 const paymentDataSet = require('../test-data/paymentData.json');
 
 for (const paymentData of paymentDataSet) {
-    test.only(`Scheduled Payment - ${paymentData.name}`, async ({ page }) => {
+    test(`Scheduled Payment - ${paymentData.name}`, async ({ page }) => {
         const loginPage = new LoginPage(page);
         await loginPage.pageredirect();
         await loginPage.performLogin();
