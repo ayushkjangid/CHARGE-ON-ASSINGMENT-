@@ -53,7 +53,7 @@ class Schedule{
         await this.paymentbutton.click();
     }
     async verifyPaymentSuccess(paymentData) {
-        await this.page.goto("https://business-app-4455-dev-ed.scratch.lightning.force.com/lightning/o/Chgon__PaymentSchedule__c/list?filterName=__Recent")
+        await this.page.goto("https://flow-flow-43412-dev-ed.scratch.lightning.force.com/lightning/o/Chgon__PaymentSchedule__c/list?filterName=__Recent")
         await this.openlatestschedulerecord.click();
         await expect(this.paymentscedulestatus).toHaveText("ActiveEdit Status");
         
@@ -63,7 +63,7 @@ class Schedule{
 
     }
     async abortPayment() {
-       await  this.page.goto("https://business-app-4455-dev-ed.scratch.lightning.force.com/lightning/o/Chgon__PaymentSchedule__c/list?filterName=__Recent")
+       await  this.page.goto("https://flow-flow-43412-dev-ed.scratch.lightning.force.com/lightning/o/Chgon__PaymentSchedule__c/list?filterName=__Recent")
         await this.openlatestschedulerecord.click();
         await this.abortbutton.click();
         await this.abourtconfirmationbutton.click();

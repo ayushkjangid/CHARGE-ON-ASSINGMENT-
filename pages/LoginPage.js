@@ -6,7 +6,7 @@ class loginPage{
         this.button=page.locator("#Login");
     }
     async pageredirect(){
-    await this.page.goto("https://business-app-4455-dev-ed.scratch.my.salesforce.com/");
+    await this.page.goto("https://test.salesforce.com/?login=1");
 }
 async performLogin(username = process.env.SF_USERNAME, password = process.env.SF_PASSWORD) {
         if (!username || !password) {
@@ -16,7 +16,7 @@ async performLogin(username = process.env.SF_USERNAME, password = process.env.SF
         await this.button.click();
         await this.password.fill(password);
         await this.button.click();
-        await this.page.goto("https://business-app-4455-dev-ed.scratch.lightning.force.com/lightning/r/Opportunity/006Rt00000X0FNYIA3/view");
+        await this.page.goto("https://flow-flow-43412-dev-ed.scratch.lightning.force.com/lightning/r/Opportunity/006hP00000HPI0PQAX/view");
     }
 }
 export default loginPage;

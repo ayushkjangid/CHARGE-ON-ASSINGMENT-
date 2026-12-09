@@ -64,7 +64,7 @@ class invoice{
         await this.transactionrecord.click();
     }   
     async navigateToTransactionHistory() {
-        await this.page.goto("https://business-app-4455-dev-ed.scratch.lightning.force.com/lightning/o/Chgon__TransactionHistory__c/list?filterName=__Recent");
+        await this.page.goto("https://flow-flow-43412-dev-ed.scratch.lightning.force.com/lightning/o/Chgon__TransactionHistory__c/list?filterName=__Recent");
         await this.recentrecordselection.click();
         await this.refundbutton.click();
         await this.refundreasoncombobox.click();
